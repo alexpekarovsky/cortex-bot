@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Testing
+.coverage
+.tox/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+
+# Logs and temporary files
+*.log
+tmp/
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
